@@ -13,5 +13,5 @@
 
 - [Сайт](https://pulsepc.vercel.app/)
 - [Скачать Pulse.exe](https://github.com/skywhyelo-lab/Plus/releases/latest/download/Pulse.exe)
-- [Купить ключ, 5 € разово](https://t.me/Pulse_buy)
+- [Купить ключ, 3,33 € разово](https://t.me/Pulse_buy)
 - [Условия возврата](https://pulsepc.vercel.app/refund.html)

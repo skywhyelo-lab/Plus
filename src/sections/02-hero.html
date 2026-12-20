@@ -1,118 +1,45 @@
-  <main>
     <section class="hero" id="hero">
-      <div class="wrap hero-copy">
-        <h1 class="rise">Windows, которая помогает побеждать</h1>
-        <p class="lead rise">Pulse: оптимизатор Windows для&nbsp;игр</p>
-        <div class="cta rise">
-          <a class="btn btn-main" href="https://github.com/skywhyelo-lab/Plus/releases/latest/download/Pulse.exe">
-            <svg class="ic" aria-hidden="true"><use href="#i-down"/></svg>Скачать для Windows
-          </a>
-          <a class="btn btn-ghost" href="https://t.me/Pulse_buy" target="_blank" rel="noopener">Купить ключ · 5&nbsp;€</a>
-        </div>
+      <div class="sky" id="sky" aria-hidden="true">
+        <span class="proc" style="--k:1.61" data-gb="3.1">chrome.exe<small>3,1&nbsp;ГБ</small></span>
+        <span class="proc" style="--k:0.56" data-gb="0.25">Telegram.exe</span>
+        <span class="proc" style="--k:1.49" data-gb="2.6" data-keep="game">cs2.exe<small>2,6&nbsp;ГБ</small></span>
+        <span class="proc" style="--k:0.75" data-gb="0.5">Spotify.exe<small>0,5&nbsp;ГБ</small></span>
+        <span class="proc" style="--k:0.38" data-gb="0.1">OneDrive.exe</span>
+        <span class="proc" style="--k:1.08" data-gb="1.2" data-keep="game">Discord.exe<small>1,2&nbsp;ГБ</small></span>
+        <span class="proc" style="--k:0.75" data-gb="0.5">ms-teams.exe<small>0,5&nbsp;ГБ</small></span>
+        <span class="proc" style="--k:0.33" data-gb="0.07">uTorrent.exe</span>
+        <span class="proc" style="--k:0.81" data-gb="0.6" data-keep="game">steamwebhelper.exe<small>0,6&nbsp;ГБ</small></span>
+        <span class="proc" style="--k:0.68" data-gb="0.4">obs64.exe</span>
+        <span class="proc" style="--k:0.51" data-gb="0.2">Viber.exe</span>
+        <span class="proc" style="--k:0.60" data-gb="0.3" data-keep="game">EpicGamesLauncher.exe</span>
+        <span class="proc" style="--k:0.35" data-gb="0.08">CCXProcess.exe</span>
       </div>
 
-      <div class="hero-stage rise">
+      <div class="hill" aria-hidden="true">
+        <img class="h-day" src="assets/images/hill-day-1600.webp" srcset="assets/images/hill-day-1600.webp 1600w, assets/images/hill-day-2880.webp 2880w" sizes="max(100vw, 160vh)" width="2880" height="1515" alt="" fetchpriority="high">
+        <img class="h-eve" data-hill="eve" width="2880" height="1515" alt="">
+        <img class="h-sun" data-hill="sun" width="2880" height="1515" alt="">
+      </div>
 
-        <div class="stage" id="heroStage">
-          <div class="win" id="winHero" data-active="0" role="group" aria-label="Pulse, экран «Обзор». Кнопка «Быстрая очистка» работает">
-            <aside class="w-side" aria-hidden="true">
-              <span class="w-logo"><svg class="ai"><use href="#a-pulse"/></svg></span>
-              <span class="w-nav"><svg class="ai"><use href="#a-dashboard"/></svg></span>
-              <span class="w-nav"><svg class="ai"><use href="#a-processes"/></svg></span>
-              <span class="w-nav"><svg class="ai"><use href="#a-shield"/></svg></span>
-              <span class="w-nav"><svg class="ai"><use href="#a-power"/></svg></span>
-              <span class="w-nav"><svg class="ai sm"><use href="#a-globe-solid"/></svg></span>
-              <span class="w-nav"><svg class="ai"><use href="#a-more"/></svg></span>
-              <span class="w-nav"><svg class="ai"><use href="#a-optimization-dial"/></svg></span>
-              <span class="w-me"><svg class="ai"><use href="#a-person"/></svg></span>
-            </aside>
-            <div class="w-top">
-              <div class="w-pill">
-                <button type="button" class="w-pb" data-mode="standard" aria-label="Режим «Стандартный»"><svg class="ai"><use href="#a-shield"/></svg></button>
-                <button type="button" class="w-pb" data-mode="game" aria-label="Режим «Игровой»"><svg class="ai"><use href="#a-gamepad"/></svg></button>
-                <button type="button" class="w-pb" data-mode="max" aria-label="Режим «Максимум»"><svg class="ai"><use href="#a-fire"/></svg></button>
-              </div>
-              <span class="w-guide" aria-hidden="true"><svg class="ic"><use href="#i-help"/></svg>GUIDE</span>
-              <span class="w-ctl" aria-hidden="true"><svg class="ai"><use href="#a-minimize"/></svg><svg class="ai"><use href="#a-dismiss"/></svg></span>
-            </div>
-
-            <div class="w-body dash">
-              <div class="w-card d-mem">
-                <p class="h4">Использование памяти</p>
-                <div class="gauge" id="gauge" style="--p:.87">
-                  <svg viewBox="0 0 120 120" aria-hidden="true">
-                    <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient></defs>
-                    <circle cx="60" cy="60" r="50" class="g-track"/>
-                    <circle cx="60" cy="60" r="50" class="g-val" pathLength="100"/>
-                  </svg>
-                  <b class="g-num"><span id="memPct">87</span>%</b>
-                  <span class="chip chip-crit g-chip" id="memChip">Ужасно</span>
-                </div>
-                <div class="d-last">
-                  <span class="tile"><svg class="ai"><use href="#a-speed"/></svg></span>
-                  <b id="lastTitle">Ещё не&nbsp;чистили</b>
-                  <p id="lastSub">Запустите очистку, и&nbsp;здесь появится, сколько освободилось</p>
-                  <button type="button" class="w-btn" id="cleanBtn">Быстрая очистка</button>
-                </div>
-              </div>
-
-              <div class="w-card d-mon">
-                <p class="h4">Мониторинг системы</p>
-                <ul class="legend" aria-hidden="true"><li class="c-cpu">CPU</li><li class="c-ram">RAM</li><li class="c-disk">Диск</li><li class="c-net">Сеть</li></ul>
-                <div class="chart" aria-hidden="true">
-                  <span class="yl" style="top:0">100%</span><span class="yl" style="top:25%">75%</span><span class="yl" style="top:50%">50%</span><span class="yl" style="top:75%">25%</span><span class="yl" style="top:100%">0%</span>
-                  <svg id="chart" viewBox="0 0 600 140" preserveAspectRatio="none">
-                    <g class="grid"><line x1="0" x2="600" y1="35" y2="35"/><line x1="0" x2="600" y1="70" y2="70"/><line x1="0" x2="600" y1="105" y2="105"/></g>
-                    <path class="ln c-net"/><path class="ln c-ram"/><path class="ln c-disk"/><path class="ln c-cpu"/>
-                  </svg>
-                  <div class="xl"><span>-50с</span><span>-37с</span><span>-25с</span><span>-12с</span><span>Сейчас</span></div>
-                </div>
-                <div class="stats">
-                  <div class="stat"><span class="st c-cpu"><svg class="ai"><use href="#a-cpu"/></svg></span><small>CPU</small><b id="stCpu">23%</b><i>Темп.: 54°</i></div>
-                  <div class="stat"><span class="st c-ram"><svg class="ai"><use href="#a-ram"/></svg></span><small>RAM</small><b id="stRam">87%</b><i>Использовано</i></div>
-                  <div class="stat"><span class="st c-disk"><svg class="ai"><use href="#a-disk"/></svg></span><small>Диск</small><b id="stDisk">4%</b><i>Активность</i></div>
-                  <div class="stat"><span class="st c-net"><svg class="ai"><use href="#a-wifi"/></svg></span><small>Сеть</small><b id="stNet">12,4 Mbps</b><i>Подключено</i></div>
-                </div>
-              </div>
-
-              <div class="w-card d-proc">
-                <p class="h4">Активные процессы</p>
-                <ul class="procs" id="procs">
-                  <li data-close="game max"><span>chrome.exe (28)</span><em>6,2%</em><em data-mem="3.1">3,1 GB</em><i class="st-on">Активен</i></li>
-                  <li data-close=""><span>cs2.exe</span><em>24,8%</em><em data-mem="2.6">2,6 GB</em><i class="st-game">Игра</i></li>
-                  <li data-close="max"><span>Discord.exe (6)</span><em>1,9%</em><em data-mem="1.2">1,2 GB</em><i class="st-on">Активен</i></li>
-                  <li data-close="game max"><span>Spotify.exe (5)</span><em>0,8%</em><em data-mem="0.64">640 MB</em><i class="st-on">Активен</i></li>
-                </ul>
-                <span class="w-link">Показать все процессы<svg class="ai"><use href="#a-chevron-right"/></svg></span>
-              </div>
-
-              <div class="w-card d-quick">
-                <p class="h4">Быстрые действия</p>
-                <div class="qrow"><span class="tile sm"><svg class="ai"><use href="#a-broom"/></svg></span><b>Очистка системы</b><small>Закрыть процессы и&nbsp;освободить память</small><svg class="ai chev"><use href="#a-chevron-right"/></svg></div>
-                <div class="qrow"><span class="tile sm"><svg class="ai"><use href="#a-settings"/></svg></span><b>Управление списком</b><small>Настройка листа</small><svg class="ai chev"><use href="#a-chevron-right"/></svg></div>
-              </div>
-
-              <div class="w-card d-hw">
-                <p class="h4">Аппаратная информация</p>
-                <dl>
-                  <div><dt>Процессор</dt><dd>AMD Ryzen 5 7600 6-Core Processor</dd></div>
-                  <div><dt>Видеокарта</dt><dd>NVIDIA GeForce RTX 4060</dd></div>
-                  <div><dt>Оперативная память</dt><dd>16 GB RAM</dd></div>
-                  <div><dt>Материнская плата</dt><dd>MSI B650M GAMING PLUS WIFI</dd></div>
-                </dl>
-                <span class="w-link">Подробнее о&nbsp;системе<svg class="ai"><use href="#a-chevron-right"/></svg></span>
-              </div>
-              <div class="toast" id="toast" role="status"></div>
-            </div>
+      <div class="hero-in">
+        <div class="hero-copy">
+          <h1>Windows без&nbsp;лишнего</h1>
+          <p class="lead">Pulse, оптимизатор для&nbsp;игр. Закрывает фон и&nbsp;настраивает систему.</p>
+          <div class="cta">
+            <a class="btn btn-main" href="https://github.com/skywhyelo-lab/Plus/releases/latest/download/Pulse.exe">Скачать Pulse</a>
+            <a class="link" href="https://t.me/Pulse_buy" target="_blank" rel="noopener">Купить ключ</a>
           </div>
         </div>
-        <div class="mode-bar">
+
+        <div class="try">
+          <p class="try-mem"><b id="heroMem">13,9</b> из&nbsp;16&nbsp;ГБ занято</p>
+          <p class="try-note" id="modeNote" aria-live="polite">Пример: вечер, игра и&nbsp;всё, что открылось само. Выберите режим.</p>
           <div class="modes" role="radiogroup" aria-label="Режим очистки">
-            <button type="button" class="mode" role="radio" aria-checked="true" data-mode="standard"><svg class="ai" aria-hidden="true"><use href="#a-shield"/></svg>Стандартный</button>
-            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="game" tabindex="-1"><svg class="ai" aria-hidden="true"><use href="#a-gamepad"/></svg>Игровой</button>
-            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="max" tabindex="-1"><svg class="ai" aria-hidden="true"><use href="#a-fire"/></svg>Максимум</button>
+            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="standard">Стандартный</button>
+            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="game" tabindex="-1">Игровой</button>
+            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="max" tabindex="-1">Максимум</button>
           </div>
-          <p class="mode-note" id="modeNote" aria-live="polite">Освобождает память. Программы не&nbsp;закрывает.</p>
+          <button type="button" class="again" id="again" hidden>Вернуть всё в&nbsp;небо</button>
         </div>
       </div>
     </section>
