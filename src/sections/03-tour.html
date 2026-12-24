@@ -1,14 +1,15 @@
     <section class="tour" id="tour">
       <div class="wrap">
-        <h2>Pulse изнутри</h2>
+        <h2>Как это выглядит</h2>
         <div class="tabs" role="tablist" aria-label="Экраны Pulse">
           <button type="button" class="tab" role="tab" id="tab-home" aria-controls="pane" aria-selected="true">Обзор</button>
           <button type="button" class="tab" role="tab" id="tab-check" aria-controls="pane" aria-selected="false" tabindex="-1">Проверка&nbsp;ПК</button>
           <button type="button" class="tab" role="tab" id="tab-opt" aria-controls="pane" aria-selected="false" tabindex="-1">Оптимизация</button>
+          <button type="button" class="tab" role="tab" id="tab-cs2" aria-controls="pane" aria-selected="false" tabindex="-1">Графика&nbsp;CS2</button>
         </div>
       </div>
       <div id="pane" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
-        <p class="wrap cap" id="cap">Память, процессы и&nbsp;железо на&nbsp;одном экране. Отсюда&nbsp;же запускается очистка.</p>
-        <div class="shot"><img id="shot" src="assets/images/app/home.webp" width="1164" height="692" alt="Окно Pulse, экран «Обзор»" loading="lazy"></div>
+        <p class="wrap cap" id="cap">Видно, кто занял память. Можно закрыть одну программу крестиком или&nbsp;всё лишнее сразу кнопкой «Очистить».</p>
+        <div class="shot"><picture><source id="shotPhone" media="(max-width: 720px)" srcset="assets/images/app/home-phone.webp" width="732" height="1048"><img id="shot" src="assets/images/app/home.webp" srcset="assets/images/app/home.webp 1560w, assets/images/app/home-2x.webp 2400w, assets/images/app/home-3x.webp 3492w" sizes="(max-width: 1290px) 92vw, max(1164px, min(91vw, 150vh, 1560px))" width="1560" height="927" alt="Окно Pulse, экран «Обзор»" loading="lazy"></picture></div>
       </div>
     </section>

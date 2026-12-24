@@ -7,9 +7,9 @@
   /* ---------- режимы: меняют небо, свет и цвет страницы ---------- */
   const MODES = ['standard', 'game', 'max'];
   const NOTES = {
-    standard: 'Освобождает память. Программы не\u00a0закрывает.',
-    game: 'Закрывает фон. Остаются игра, Discord, Steam и\u00a0драйверы.',
-    max: 'Закрывает всё, кроме Windows. Даже игру и\u00a0Discord.'
+    standard: 'Память почистилась, все программы остались открыты.',
+    game: 'Остались игра, Discord и\u00a0лаунчеры. Остальное закрыто.',
+    max: 'Закрыто всё, кроме самой Windows. Игру и\u00a0Discord придётся запустить заново.'
   };
   const THEME = { standard: '#1757c2', game: '#0a143e', max: '#56295f' };
   const note = $('modeNote'), again = $('again'), sky = $('sky'), heroMem = $('heroMem');
@@ -93,17 +93,20 @@
 
   /* ---------- скриншоты Pulse ---------- */
   const CAPS = {
-    home: ['Обзор', 'Память, процессы и\u00a0железо на\u00a0одном экране. Отсюда\u00a0же запускается очистка.'],
-    check: ['Проверка ПК', 'Pulse сам находит, что отнимает FPS, и\u00a0исправляет по\u00a0вашей кнопке.'],
-    opt: ['Оптимизация', '57 настроек за\u00a0один запуск: диск, сеть, службы, питание процессора. «Максимум» добавляет ещё\u00a010.']
+    home: ['Обзор', 'Видно, кто занял память. Можно закрыть одну программу крестиком или\u00a0всё лишнее сразу кнопкой «Очистить».', 1048 / 732],
+    check: ['Проверка ПК', 'Pulse смотрит драйвер, герцовку монитора, температуры, файл подкачки и\u00a0ещё около двадцати вещей. Пишет, что не\u00a0так, и\u00a0предлагает исправить.', 734 / 1086],
+    opt: ['Оптимизация', 'Больше 60 настроек Windows за\u00a0один запуск, разбираться в\u00a0них не\u00a0нужно. «Максимум» добавляет ещё\u00a010, но\u00a0с\u00a0ним не\u00a0запустится FACEIT.', 1048 / 964],
+    cs2: ['Графика CS2', 'Те\u00a0же пункты, что в\u00a0меню игры, но\u00a0саму игру запускать не\u00a0надо. Рядом так\u00a0же правятся сенса, прицел и\u00a0бинды.']
   };
-  const tabs = [...document.querySelectorAll('.tab')], shot = $('shot'), cap = $('cap'), pane = $('pane');
+  const tabs = [...document.querySelectorAll('.tab')], shot = $('shot'), shotPhone = $('shotPhone'), cap = $('cap'), pane = $('pane');
   function openTab(tab) {
     const page = tab.id.replace('tab-', '');
     tabs.forEach(t => { const on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
     pane.setAttribute('aria-labelledby', tab.id);
     cap.textContent = CAPS[page][1];
     shot.alt = `Окно Pulse, экран «${CAPS[page][0]}»`;
+    if (page !== 'cs2') { shotPhone.srcset = `assets/images/app/${page}-phone.webp`; shotPhone.width = 1000; shotPhone.height = Math.round(1000 * CAPS[page][2]); }
+    shot.srcset = `assets/images/app/${page}.webp 1560w, assets/images/app/${page}-2x.webp 2400w, assets/images/app/${page}-3x.webp 3492w`;
     shot.src = `assets/images/app/${page}.webp`;
   }
   tabs.forEach(t => t.addEventListener('click', () => openTab(t)));
@@ -123,6 +126,22 @@
     const on = !rows.some(isOn);
     rows.forEach((li, i) => setTimeout(() => { setRow(li, on); if (i === rows.length - 1) sync(); }, reduce ? 0 : i * 70));
   });
+
+  /* ---------- телефон: Pulse.exe там не запустить, поэтому вместо «Скачать» — отправить ссылку себе ---------- */
+  if (/Android|iPhone|iPad|iPod/.test(navigator.userAgent) && (navigator.share || navigator.clipboard)) {
+    const url = 'https://pulsepc.vercel.app/';
+    document.querySelectorAll('.cta a.btn').forEach(a => { a.hidden = true; });
+    document.querySelectorAll('.to-pc').forEach(b => {
+      b.hidden = false;
+      b.addEventListener('click', async () => {
+        try {
+          if (navigator.share) { await navigator.share({ title: 'Pulse', url }); return; }
+          await navigator.clipboard.writeText(url);
+          b.textContent = 'Ссылка скопирована';
+        } catch { /* человек закрыл окно «Поделиться» */ }
+      });
+    });
+  }
 
   /* ---------- режим из адреса: ?mode=game ---------- */
   const q = new URLSearchParams(location.search).get('mode');
