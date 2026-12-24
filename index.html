@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pulse (Пульс): оптимизатор Windows для игр и CS2</title>
-  <meta name="description" content="Pulse: программа для оптимизации Windows под игры. Закрывает фон, настраивает 57 параметров системы, проверяет ПК по 24 пунктам, ставит конфиги про-игроков CS2. Windows 10 и 11, ключ 3,33 €.">
+  <meta name="description" content="Pulse: программа для оптимизации Windows под игры. Одной кнопкой закрывает лишние программы, меняет больше 60 настроек системы, находит слабые места ПК, ставит конфиги про-игроков CS2. Windows 10 и 11, ключ 3,33 €.">
   <meta name="theme-color" content="#1757c2">
   <link rel="canonical" href="https://pulsepc.vercel.app/">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
@@ -13,8 +13,8 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Pulse">
   <meta property="og:title" content="Pulse: оптимизатор Windows для игр и CS2">
-  <meta property="og:description" content="Закрывает фон, настраивает Windows под игры и проверяет ПК. Всё можно вернуть как было.">
-  <meta property="og:image" content="https://pulsepc.vercel.app/assets/images/pulse-preview-20261220.png">
+  <meta property="og:description" content="Одной кнопкой закрывает всё, что мешает игре, и настраивает Windows. Любую настройку можно вернуть.">
+  <meta property="og:image" content="https://pulsepc.vercel.app/assets/images/pulse-preview-20261224.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
@@ -22,8 +22,8 @@
   <meta property="og:locale" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pulse: оптимизатор Windows для игр и CS2">
-  <meta name="twitter:description" content="Закрывает фон, настраивает Windows под игры и проверяет ПК. Всё можно вернуть как было.">
-  <meta name="twitter:image" content="https://pulsepc.vercel.app/assets/images/pulse-preview-20261220.png">
+  <meta name="twitter:description" content="Одной кнопкой закрывает всё, что мешает игре, и настраивает Windows. Любую настройку можно вернуть.">
+  <meta name="twitter:image" content="https://pulsepc.vercel.app/assets/images/pulse-preview-20261224.png">
 
   <script type="application/ld+json">
   {
@@ -31,9 +31,9 @@
     "@type": "SoftwareApplication",
     "name": "Pulse",
     "alternateName": ["Пульс", "Pulse PC", "Pulse оптимизатор"],
-    "description": "Программа для оптимизации Windows под игры: закрывает фоновые программы, настраивает 57 параметров системы, проверяет ПК по 24 пунктам, ставит конфиги про-игроков CS2. Все изменения можно вернуть.",
+    "description": "Программа для оптимизации Windows под игры: закрывает фоновые программы, меняет больше 60 настроек системы, находит слабые места ПК, ставит конфиги про-игроков CS2. Все изменения можно вернуть.",
     "url": "https://pulsepc.vercel.app/",
-    "image": "https://pulsepc.vercel.app/assets/images/pulse-preview-20261220.png",
+    "image": "https://pulsepc.vercel.app/assets/images/pulse-preview-20261224.png",
     "downloadUrl": "https://github.com/skywhyelo-lab/Plus/releases/latest/download/Pulse.exe",
     "inLanguage": "ru",
     "operatingSystem": "Windows 10, Windows 11",
@@ -96,17 +96,18 @@
 
       <div class="hero-in">
         <div class="hero-copy">
-          <h1>Windows без&nbsp;лишнего</h1>
-          <p class="lead">Pulse, оптимизатор для&nbsp;игр. Закрывает фон и&nbsp;настраивает систему.</p>
+          <h1>Закрывает всё, что&nbsp;мешает игре</h1>
+          <p class="lead">Пока вы играете, в&nbsp;фоне висят браузер, обновлялки и&nbsp;десяток служб Windows. Pulse закроет их одной кнопкой и&nbsp;настроит систему под&nbsp;игру.</p>
           <div class="cta">
             <a class="btn btn-main" href="https://github.com/skywhyelo-lab/Plus/releases/latest/download/Pulse.exe">Скачать Pulse</a>
+            <button type="button" class="btn btn-main to-pc" hidden>Отправить на&nbsp;ПК</button>
             <a class="link" href="https://t.me/Pulse_buy" target="_blank" rel="noopener">Купить ключ</a>
           </div>
         </div>
 
         <div class="try">
           <p class="try-mem"><b id="heroMem">13,9</b> из&nbsp;16&nbsp;ГБ занято</p>
-          <p class="try-note" id="modeNote" aria-live="polite">Пример: вечер, игра и&nbsp;всё, что открылось само. Выберите режим.</p>
+          <p class="try-note" id="modeNote" aria-live="polite">Так выглядит обычный вечер с&nbsp;CS2. Нажмите режим и&nbsp;посмотрите, что закроется.</p>
           <div class="modes" role="radiogroup" aria-label="Режим очистки">
             <button type="button" class="mode" role="radio" aria-checked="false" data-mode="standard">Стандартный</button>
             <button type="button" class="mode" role="radio" aria-checked="false" data-mode="game" tabindex="-1">Игровой</button>
@@ -119,16 +120,17 @@
 
     <section class="tour" id="tour">
       <div class="wrap">
-        <h2>Pulse изнутри</h2>
+        <h2>Как это выглядит</h2>
         <div class="tabs" role="tablist" aria-label="Экраны Pulse">
           <button type="button" class="tab" role="tab" id="tab-home" aria-controls="pane" aria-selected="true">Обзор</button>
           <button type="button" class="tab" role="tab" id="tab-check" aria-controls="pane" aria-selected="false" tabindex="-1">Проверка&nbsp;ПК</button>
           <button type="button" class="tab" role="tab" id="tab-opt" aria-controls="pane" aria-selected="false" tabindex="-1">Оптимизация</button>
+          <button type="button" class="tab" role="tab" id="tab-cs2" aria-controls="pane" aria-selected="false" tabindex="-1">Графика&nbsp;CS2</button>
         </div>
       </div>
       <div id="pane" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
-        <p class="wrap cap" id="cap">Память, процессы и&nbsp;железо на&nbsp;одном экране. Отсюда&nbsp;же запускается очистка.</p>
-        <div class="shot"><img id="shot" src="assets/images/app/home.webp" width="1164" height="692" alt="Окно Pulse, экран «Обзор»" loading="lazy"></div>
+        <p class="wrap cap" id="cap">Видно, кто занял память. Можно закрыть одну программу крестиком или&nbsp;всё лишнее сразу кнопкой «Очистить».</p>
+        <div class="shot"><picture><source id="shotPhone" media="(max-width: 720px)" srcset="assets/images/app/home-phone.webp" width="732" height="1048"><img id="shot" src="assets/images/app/home.webp" srcset="assets/images/app/home.webp 1560w, assets/images/app/home-2x.webp 2400w, assets/images/app/home-3x.webp 3492w" sizes="(max-width: 1290px) 92vw, max(1164px, min(91vw, 150vh, 1560px))" width="1560" height="927" alt="Окно Pulse, экран «Обзор»" loading="lazy"></picture></div>
       </div>
     </section>
 
@@ -136,41 +138,41 @@
       <div class="wrap">
         <div class="s-head">
           <h2>Всё можно вернуть</h2>
-          <p>Перед каждой настройкой Pulse записывает, как было. Откатить можно всё сразу или по&nbsp;одной. Попробуйте.</p>
+          <p>Прежде чем что-то поменять, Pulse запоминает, как было. Не&nbsp;понравилась одна настройка, верните только её. Здесь можно понажимать, это пример.</p>
         </div>
         <ul class="j-list" id="journal" aria-label="Журнал изменений, пример">
-          <li><b>Запись игр и&nbsp;Game Bar</b><small>Фоновая запись и&nbsp;оверлей не&nbsp;отнимают кадры</small><button type="button" class="j-btn">Вернуть</button></li>
-          <li><b>Ускорение мыши</b><small>Курсор двигается 1:1 с&nbsp;рукой</small><button type="button" class="j-btn">Вернуть</button></li>
-          <li><b>SysMain на&nbsp;SSD</b><small>Предзагрузка программ не&nbsp;грузит диск</small><button type="button" class="j-btn">Вернуть</button></li>
-          <li><b>Сетевой адаптер</b><small>Без энергосбережения и&nbsp;пробуждения по&nbsp;сети</small><button type="button" class="j-btn">Вернуть</button></li>
-          <li><b>План питания Pulse</b><small>Ядра не&nbsp;засыпают посреди игры</small><button type="button" class="j-btn">Вернуть</button></li>
+          <li><b>Запись игр и&nbsp;Game Bar</b><small>Windows не&nbsp;пишет игру в&nbsp;фоне</small><button type="button" class="j-btn">Вернуть</button></li>
+          <li><b>Ускорение мыши</b><small>Выключено, курсор идёт ровно за&nbsp;рукой</small><button type="button" class="j-btn">Вернуть</button></li>
+          <li><b>SysMain на&nbsp;SSD</b><small>Не&nbsp;подгружает программы заранее: SSD и&nbsp;так быстрый</small><button type="button" class="j-btn">Вернуть</button></li>
+          <li><b>Сетевой адаптер</b><small>Не&nbsp;засыпает ради экономии энергии</small><button type="button" class="j-btn">Вернуть</button></li>
+          <li><b>План питания Pulse</b><small>Ядра процессора не&nbsp;засыпают посреди игры</small><button type="button" class="j-btn">Вернуть</button></li>
         </ul>
         <div class="j-foot">
           <button type="button" class="btn" id="jAll">Вернуть как было</button>
           <span id="jCount" aria-live="polite">Применено 5 из&nbsp;5</span>
         </div>
         <div class="facts">
-          <p><b>FACEIT работает.</b> Обычная оптимизация не&nbsp;трогает античиты и&nbsp;обновления. Перед «Максимумом» Pulse покажет, что перестанет работать.</p>
-          <p><b>Ничего без вашей кнопки.</b> Проверка ПК только показывает, что мешает. Исправлять или&nbsp;нет, решаете вы.</p>
+          <p><b>FACEIT продолжит работать.</b> Обычная оптимизация не&nbsp;трогает античиты и&nbsp;обновления Windows. С&nbsp;«Максимумом» он не&nbsp;запустится, и&nbsp;Pulse скажет об&nbsp;этом до&nbsp;нажатия.</p>
+          <p><b>Проверка ничего не&nbsp;меняет.</b> Она показывает, что не&nbsp;так с&nbsp;компьютером. Исправлять или&nbsp;оставить, решаете вы.</p>
         </div>
       </div>
     </section>
 
     <section class="more" id="more">
       <div class="wrap">
-        <h2>Ещё в&nbsp;Pulse</h2>
+        <h2>Что ещё умеет</h2>
         <dl class="extras">
-          <div><dt>CS2 Config Lab</dt><dd>Бинды, сенса, прицел и&nbsp;графика без консоли. Есть конфиги про-игроков</dd></div>
-          <div><dt>Мышь и&nbsp;прерывания</dt><dd>Мышь и&nbsp;видеокарта получают свои ядра процессора</dd></div>
-          <div><dt>Драйвер NVIDIA</dt><dd>Ставится без NVIDIA App и&nbsp;телеметрии</dd></div>
-          <div><dt>Стресс-тест</dt><dd>Нагрузка на&nbsp;процессор и&nbsp;видеокарту, поиск ошибок в&nbsp;памяти</dd></div>
-          <div><dt>Автозапуск</dt><dd>Сколько секунд стоит загрузка Windows и&nbsp;кто её тормозит</dd></div>
-          <div><dt>Процессы</dt><dd>Что занимает память и&nbsp;что не&nbsp;закрывать при очистке</dd></div>
-          <div><dt>Сеть</dt><dd>Пинг до&nbsp;серверов CS2 и&nbsp;скорость канала</dd></div>
-          <div><dt>Решение проблем</dt><dd>Выбираете, что сломалось, и&nbsp;Pulse чинит</dd></div>
+          <div><dt>CS2 Config Lab</dt><dd>Сенса, прицел и&nbsp;бинды меняются без консоли. Можно взять конфиг s1mple или&nbsp;ZywOo</dd></div>
+          <div><dt>Мышь и&nbsp;прерывания</dt><dd>Разводит мышь и&nbsp;видеокарту по&nbsp;разным ядрам, чтобы не&nbsp;мешали друг другу</dd></div>
+          <div><dt>Драйвер NVIDIA</dt><dd>Ставит один драйвер, без NVIDIA App и&nbsp;телеметрии</dd></div>
+          <div><dt>Стресс-тест</dt><dd>Нагружает процессор и&nbsp;видеокарту, ищет ошибки в&nbsp;оперативной памяти</dd></div>
+          <div><dt>Автозапуск</dt><dd>Показывает, сколько секунд грузится Windows и&nbsp;кто её тормозит</dd></div>
+          <div><dt>Процессы</dt><dd>Здесь отмечают программы, которые при очистке трогать нельзя</dd></div>
+          <div><dt>Сеть</dt><dd>Пинг до&nbsp;серверов CS2 и&nbsp;скорость интернета</dd></div>
+          <div><dt>Решение проблем</dt><dd>Пропал звук, <span class="nb">Wi-Fi</span> или&nbsp;Bluetooth? Выбираете, что сломалось, и&nbsp;Pulse возвращает нужные настройки</dd></div>
           <div class="ex-remote" id="remote">
             <dt>Pulse Remote</dt>
-            <dd>Телефон как пульт: нагрузка ПК, очистка, сон и&nbsp;выключение. Android, по&nbsp;домашней сети, без облака. <a href="https://github.com/skywhyelo-lab/Plus/releases/download/1.3.3/PulseRemote.apk">Скачать&nbsp;APK</a></dd>
+            <dd>С&nbsp;телефона видно нагрузку компьютера, можно почистить память, усыпить его или&nbsp;выключить, не&nbsp;вставая с&nbsp;дивана. Нужен Android и&nbsp;общий <span class="nb">Wi-Fi.</span> <a href="https://github.com/skywhyelo-lab/Plus/releases/download/1.3.3/PulseRemote.apk">Скачать&nbsp;APK</a></dd>
           </div>
         </dl>
       </div>
@@ -182,23 +184,19 @@
         <div class="qa">
           <details>
             <summary>Как купить и&nbsp;активировать?</summary>
-            <p>Напишите в&nbsp;Telegram <a href="https://t.me/Pulse_buy" target="_blank" rel="noopener">@Pulse_buy</a>. Ключ вводится в&nbsp;Pulse и&nbsp;привязывается к&nbsp;компьютеру. При запуске нужен интернет: ключ проверяется онлайн.</p>
+            <p>Напишите в&nbsp;Telegram <a href="https://t.me/Pulse_buy" target="_blank" rel="noopener">@Pulse_buy</a>, вам пришлют ключ. Введите его в&nbsp;Pulse, и&nbsp;он привяжется к&nbsp;этому компьютеру. Интернет нужен при каждом запуске, чтобы проверить ключ.</p>
           </details>
           <details>
             <summary>Не забанят в&nbsp;игре?</summary>
-            <p>Pulse не&nbsp;внедряется в&nbsp;игры и&nbsp;не&nbsp;читает их память, он меняет настройки Windows. С&nbsp;обычной оптимизацией FACEIT работает. «Максимум» отключает защиту, без которой FACEIT не&nbsp;запустится, и&nbsp;Pulse предупреждает об&nbsp;этом заранее.</p>
-          </details>
-          <details>
-            <summary>Как вернуть всё назад?</summary>
-            <p>В&nbsp;«Оптимизации» есть кнопка «Вернуть как было». Там&nbsp;же журнал: можно откатить одну настройку, не&nbsp;трогая остальные.</p>
+            <p>Pulse не&nbsp;внедряется в&nbsp;игры и&nbsp;не&nbsp;читает их память. Он меняет настройки Windows, а&nbsp;для&nbsp;CS2 ещё и&nbsp;обычные файлы конфига, те&nbsp;же, что правят руками.</p>
           </details>
           <details>
             <summary>Зачем права администратора?</summary>
-            <p>Без них Windows не&nbsp;даёт менять службы, сеть и&nbsp;питание. Pulse попросит права при запуске.</p>
+            <p>Без них Windows не&nbsp;даст менять службы, сеть и&nbsp;питание. Окно с&nbsp;запросом появится при запуске.</p>
           </details>
           <details>
             <summary>Подойдёт ли мой компьютер?</summary>
-            <p>Нужна Windows 10 или 11, 64&nbsp;бит. Работает с&nbsp;любым железом; установка драйвера и&nbsp;свои разрешения экрана работают только для видеокарт NVIDIA.</p>
+            <p>Если стоит 64-битная Windows 10 или&nbsp;11, подойдёт. С&nbsp;видеокартой AMD или&nbsp;Intel не&nbsp;будет двух вещей: установки драйвера и&nbsp;своих разрешений экрана.</p>
           </details>
           <details>
             <summary>Можно вернуть деньги?</summary>
@@ -213,9 +211,10 @@
       <div class="wrap dl-in">
         <div class="dl-main">
           <h2>3,33&nbsp;€ один&nbsp;раз</h2>
-          <p>Без подписки. Ключ привязывается к&nbsp;компьютеру, покупка в&nbsp;Telegram, там&nbsp;же помогут с&nbsp;активацией. Если ключ не&nbsp;активирован, 14&nbsp;дней на&nbsp;<a href="refund.html">возврат</a>.</p>
+          <p>Подписки нет. Ключ на&nbsp;один компьютер покупают в&nbsp;Telegram, там&nbsp;же помогут его ввести. Передумали и&nbsp;ещё не&nbsp;активировали? <a href="refund.html">Вернём деньги</a> в&nbsp;течение 14&nbsp;дней.</p>
           <div class="cta">
             <a class="btn" href="https://github.com/skywhyelo-lab/Plus/releases/latest/download/Pulse.exe">Скачать Pulse</a>
+            <button type="button" class="btn to-pc" hidden>Отправить на&nbsp;ПК</button>
             <a class="link" href="https://t.me/Pulse_buy" target="_blank" rel="noopener">Купить ключ</a>
           </div>
         </div>
